@@ -74,7 +74,7 @@ Kaggle link above and place it in the repository root (or update the path in the
 
 ```bash
 # 1. clone
-git clone https://github.com/<your-handle>/crop-recommendation-ensemble.git
+git clone https://github.com/Chandan460/crop-recommendation-ensemble.git
 cd crop-recommendation-ensemble
 
 # 2. (optional) create a virtual environment
