@@ -1,0 +1,24 @@
+# Data (download from Kaggle; not redistributed)
+Crop_recommendation.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Outputs
+*.log
+
+# Generated artifacts
+IEEE_paper_artifacts_*.zip
+figures/
